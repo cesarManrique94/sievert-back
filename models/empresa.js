@@ -1,5 +1,5 @@
 module.exports = (sequelize, DataTypes) => {
-  const Empresa = sequelize.define('Empresa', {
+const EmpresaSede = require('./empresaSede')(sequelize, DataTypes);
     razon_social: {
       type: DataTypes.STRING,
       allowNull: false
