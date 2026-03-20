@@ -1,4 +1,4 @@
-const { Empresa } = require('../models');
+const { Empresa } = require('../models/empresa');
 
 module.exports = {
   // Crear una nueva empresa

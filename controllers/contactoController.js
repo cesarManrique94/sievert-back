@@ -1,4 +1,4 @@
-const { Contacto } = require('../models');
+const { Contacto } = require('../models/contacto');
 
 module.exports = {
   // Crear un nuevo contacto

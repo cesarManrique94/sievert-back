@@ -1,4 +1,4 @@
-const { Ejecutivo } = require('../models');
+const { Ejecutivo } = require('../models/ejecutivo');
 
 module.exports = {
   // Crear un nuevo ejecutivo
